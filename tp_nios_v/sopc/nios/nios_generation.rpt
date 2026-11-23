@@ -2,7 +2,6 @@ Info: Starting: Create simulation model
 Info: qsys-generate "C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios.qsys" --simulation=VHDL --allow-mixed-language-simulation --output-directory="C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios\simulation" --family="Cyclone V" --part=5CEBA2F17A7
 Progress: Loading sopc/nios.qsys
 Progress: Reading input file
-Warning: Invalid device family name in input file: Cyclone V
 Progress: Adding clk_0 [clock_source 24.1]
 Progress: Parameterizing module clk_0
 Progress: Adding intel_niosv_m_0 [intel_niosv_m 26.0.0]
@@ -22,16 +21,15 @@ Warning: nios.intel_niosv_m_0: Properties (associatedClock) have been set on int
 Warning: nios.intel_niosv_m_0: Properties (associatedClock,associatedReset) have been set on interface instruction_manager - in composed mode these are ignored
 Warning: nios.intel_niosv_m_0: Properties (associatedClock,associatedReset) have been set on interface data_manager - in composed mode these are ignored
 Info: nios.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
-Warning: nios.jtag_uart_0: Interrupt sender jtag_uart_0.irq is not connected to an interrupt receiver
 Info: nios: Generating "nios" for SIM_VHDL
 Info: intel_niosv_m_0: "nios" instantiated intel_niosv_m "intel_niosv_m_0"
 Info: jtag_uart_0: "nios" instantiated altera_avalon_jtag_uart "jtag_uart_0"
 Info: onchip_memory2_0: Starting RTL generation for module 'nios_onchip_memory2_0'
-Info: onchip_memory2_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=nios_onchip_memory2_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0003_onchip_memory2_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --vhdl --config=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0003_onchip_memory2_0_gen//nios_onchip_memory2_0_component_configuration.pl --do_build_sim=1 --sim_dir=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0003_onchip_memory2_0_gen/}]
+Info: onchip_memory2_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=nios_onchip_memory2_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0058_onchip_memory2_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --vhdl --config=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0058_onchip_memory2_0_gen//nios_onchip_memory2_0_component_configuration.pl --do_build_sim=1 --sim_dir=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0058_onchip_memory2_0_gen/}]
 Info: onchip_memory2_0: Done RTL generation for module 'nios_onchip_memory2_0'
 Info: onchip_memory2_0: "nios" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
 Info: pio_0: Starting RTL generation for module 'nios_pio_0'
-Info: pio_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=nios_pio_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0004_pio_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --vhdl --config=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0004_pio_0_gen//nios_pio_0_component_configuration.pl --do_build_sim=1 --sim_dir=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0004_pio_0_gen/}]
+Info: pio_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=nios_pio_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0059_pio_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --vhdl --config=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0059_pio_0_gen//nios_pio_0_component_configuration.pl --do_build_sim=1 --sim_dir=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0059_pio_0_gen/}]
 Info: pio_0: Done RTL generation for module 'nios_pio_0'
 Info: pio_0: "nios" instantiated altera_avalon_pio "pio_0"
 Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0
@@ -83,10 +81,10 @@ Info: Finished: Create simulation model
 Info: Starting: Create Modelsim Project.
 Info: sim-script-gen --spd="C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios\nios.spd" --output-directory="C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/sopc/nios/simulation/" --use-relative-paths=true
 Info: Doing: ip-make-simscript --spd=C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios\nios.spd --output-directory=C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/sopc/nios/simulation/ --use-relative-paths=true
-Info: Generating the following file(s) for MODELSIM simulator in C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/sopc/nios/simulation/ directory:
-Info: 	mentor/msim_setup.tcl
 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/sopc/nios/simulation/ directory:
 Info: 	aldec/rivierapro_setup.tcl
+Info: Generating the following file(s) for MODELSIM simulator in C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/sopc/nios/simulation/ directory:
+Info: 	mentor/msim_setup.tcl
 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/sopc/nios/simulation/.
 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
 Info: Finished: Create Modelsim Project.
@@ -94,7 +92,6 @@ Info: Starting: Create block symbol file (.bsf)
 Info: qsys-generate "C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios.qsys" --block-symbol-file --output-directory="C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios" --family="Cyclone V" --part=5CEBA2F17A7
 Progress: Loading sopc/nios.qsys
 Progress: Reading input file
-Warning: Invalid device family name in input file: Cyclone V
 Progress: Adding clk_0 [clock_source 24.1]
 Progress: Parameterizing module clk_0
 Progress: Adding intel_niosv_m_0 [intel_niosv_m 26.0.0]
@@ -114,7 +111,6 @@ Warning: nios.intel_niosv_m_0: Properties (associatedClock) have been set on int
 Warning: nios.intel_niosv_m_0: Properties (associatedClock,associatedReset) have been set on interface instruction_manager - in composed mode these are ignored
 Warning: nios.intel_niosv_m_0: Properties (associatedClock,associatedReset) have been set on interface data_manager - in composed mode these are ignored
 Info: nios.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
-Warning: nios.jtag_uart_0: Interrupt sender jtag_uart_0.irq is not connected to an interrupt receiver
 Info: qsys-generate succeeded.
 Info: Finished: Create block symbol file (.bsf)
 Info: 
@@ -122,7 +118,6 @@ Info: Starting: Create HDL design files for synthesis
 Info: qsys-generate "C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios.qsys" --synthesis=VHDL --output-directory="C:\Users\User\OneDrive - unb.br\8o_semestre\fpga avancee\Advanced_FPGA_Arthur_Ana_2026\2\tp_nios_v\sopc\nios\synthesis" --family="Cyclone V" --part=5CEBA2F17A7
 Progress: Loading sopc/nios.qsys
 Progress: Reading input file
-Warning: Invalid device family name in input file: Cyclone V
 Progress: Adding clk_0 [clock_source 24.1]
 Progress: Parameterizing module clk_0
 Progress: Adding intel_niosv_m_0 [intel_niosv_m 26.0.0]
@@ -142,16 +137,15 @@ Warning: nios.intel_niosv_m_0: Properties (associatedClock) have been set on int
 Warning: nios.intel_niosv_m_0: Properties (associatedClock,associatedReset) have been set on interface instruction_manager - in composed mode these are ignored
 Warning: nios.intel_niosv_m_0: Properties (associatedClock,associatedReset) have been set on interface data_manager - in composed mode these are ignored
 Info: nios.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
-Warning: nios.jtag_uart_0: Interrupt sender jtag_uart_0.irq is not connected to an interrupt receiver
 Info: nios: Generating "nios" for QUARTUS_SYNTH
 Info: intel_niosv_m_0: "nios" instantiated intel_niosv_m "intel_niosv_m_0"
 Info: jtag_uart_0: "nios" instantiated altera_avalon_jtag_uart "jtag_uart_0"
 Info: onchip_memory2_0: Starting RTL generation for module 'nios_onchip_memory2_0'
-Info: onchip_memory2_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=nios_onchip_memory2_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0031_onchip_memory2_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --verilog --config=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0031_onchip_memory2_0_gen//nios_onchip_memory2_0_component_configuration.pl --do_build_sim=0}]
+Info: onchip_memory2_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=nios_onchip_memory2_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0086_onchip_memory2_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --verilog --config=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0086_onchip_memory2_0_gen//nios_onchip_memory2_0_component_configuration.pl --do_build_sim=0}]
 Info: onchip_memory2_0: Done RTL generation for module 'nios_onchip_memory2_0'
 Info: onchip_memory2_0: "nios" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
 Info: pio_0: Starting RTL generation for module 'nios_pio_0'
-Info: pio_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=nios_pio_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0032_pio_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --verilog --config=C:/Users/User/AppData/Local/Temp/alt0780_6822303823315163637.dir/0032_pio_0_gen//nios_pio_0_component_configuration.pl --do_build_sim=0}]
+Info: pio_0:   Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_lite/24.1std/quartus/bin64/perl/bin/perl.exe -I C:/altera_lite/24.1std/quartus/bin64/perl/lib -I C:/altera_lite/24.1std/quartus/sopc_builder/bin/europa -I C:/altera_lite/24.1std/quartus/sopc_builder/bin -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/altera_lite/24.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=nios_pio_0 --dir=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0087_pio_0_gen/ --quartus_dir=C:/altera_lite/24.1std/quartus --verilog --config=C:/Users/User/AppData/Local/Temp/alt0780_612834251576248347.dir/0087_pio_0_gen//nios_pio_0_component_configuration.pl --do_build_sim=0}]
 Info: pio_0: Done RTL generation for module 'nios_pio_0'
 Info: pio_0: "nios" instantiated altera_avalon_pio "pio_0"
 Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0

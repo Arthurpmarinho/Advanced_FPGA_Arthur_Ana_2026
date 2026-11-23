@@ -13,14 +13,7 @@ entity tp_nios_v is
 end entity tp_nios_v;
 
 architecture rtl of tp_nios_v is
-    component nios is
-        port (
-            clk_clk                          : in  std_logic := '0';
-            reset_reset_n                    : in  std_logic := '0';
-            pio_0_external_connection_export : out std_logic_vector(9 downto 0)
-        );
-    end component nios;
-    
+
 begin
 
     nios0 : entity nios.nios
