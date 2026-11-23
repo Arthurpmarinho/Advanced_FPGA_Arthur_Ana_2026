@@ -1,2 +1,3 @@
 /.vscode
 *.flock
+*.db_info
