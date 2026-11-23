@@ -1,8 +1,19 @@
-#include <stdio.h>
+#include <unistd.h>
 
-int main (void)
+#include "system.h"
+#include "altera_avalon_pio_regs.h"
+
+int main(void)
 {
-	printf("Hello, world!\n");
+    while (1)
+    {
+        for (int i = 0; i < 10; i++)
+        {
 
-	return 0;
+            IOWR_ALTERA_AVALON_PIO_DATA(PIO_0_BASE, 1 << i);
+            usleep(100000);
+        }
+    }
+
+    return 0;
 }

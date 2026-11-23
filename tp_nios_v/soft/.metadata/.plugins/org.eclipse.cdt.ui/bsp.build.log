@@ -1,0 +1,6 @@
+11:57:19 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_lite\\24.1std\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target hal2_bsp
+
+11:57:19 Build Finished. 0 errors, 0 warnings. (took 729ms)
+

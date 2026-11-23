@@ -1,5 +1,5 @@
 Assembler report for tp_nios_v
-Mon Nov 23 10:08:38 2026
+Mon Nov 23 11:43:47 2026
 Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
 
 
@@ -11,7 +11,7 @@ Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
   3. Assembler Settings
   4. Assembler Encrypted IP Cores Summary
   5. Assembler Generated Files
-  6. Assembler Device Options: C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/synt/output_files/tp_nios_v.sof
+  6. Assembler Device Options: C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/synt/output_files/tp_nios_v.sof
   7. Assembler Messages
 
 
@@ -39,7 +39,7 @@ on the Quartus Prime software download page.
 +---------------------------------------------------------------+
 ; Assembler Summary                                             ;
 +-----------------------+---------------------------------------+
-; Assembler Status      ; Successful - Mon Nov 23 10:08:38 2026 ;
+; Assembler Status      ; Successful - Mon Nov 23 11:43:47 2026 ;
 ; Revision Name         ; tp_nios_v                             ;
 ; Top-level Entity Name ; tp_nios_v                             ;
 ; Family                ; Cyclone V                             ;
@@ -65,23 +65,23 @@ on the Quartus Prime software download page.
 +--------+------------------------+--------------+
 
 
-+------------------------------------------------------------------------------------------------------------------------------------+
-; Assembler Generated Files                                                                                                          ;
-+------------------------------------------------------------------------------------------------------------------------------------+
-; File Name                                                                                                                          ;
-+------------------------------------------------------------------------------------------------------------------------------------+
-; C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/synt/output_files/tp_nios_v.sof ;
-+------------------------------------------------------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------------------------+
+; Assembler Generated Files                                                                             ;
++-------------------------------------------------------------------------------------------------------+
+; File Name                                                                                             ;
++-------------------------------------------------------------------------------------------------------+
+; C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/synt/output_files/tp_nios_v.sof ;
++-------------------------------------------------------------------------------------------------------+
 
 
-+--------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Assembler Device Options: C:/Users/User/OneDrive - unb.br/8o_semestre/fpga avancee/Advanced_FPGA_Arthur_Ana_2026/2/tp_nios_v/synt/output_files/tp_nios_v.sof ;
-+----------------+---------------------------------------------------------------------------------------------------------------------------------------------+
-; Option         ; Setting                                                                                                                                     ;
-+----------------+---------------------------------------------------------------------------------------------------------------------------------------------+
-; JTAG usercode  ; 0x03A776CD                                                                                                                                  ;
-; Checksum       ; 0x03A776CD                                                                                                                                  ;
-+----------------+---------------------------------------------------------------------------------------------------------------------------------------------+
++---------------------------------------------------------------------------------------------------------------------------------+
+; Assembler Device Options: C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/synt/output_files/tp_nios_v.sof ;
++----------------+----------------------------------------------------------------------------------------------------------------+
+; Option         ; Setting                                                                                                        ;
++----------------+----------------------------------------------------------------------------------------------------------------+
+; JTAG usercode  ; 0x03A577EC                                                                                                     ;
+; Checksum       ; 0x03A577EC                                                                                                     ;
++----------------+----------------------------------------------------------------------------------------------------------------+
 
 
 +--------------------+
@@ -90,14 +90,14 @@ on the Quartus Prime software download page.
 Info: *******************************************************************
 Info: Running Quartus Prime Assembler
     Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 23 10:08:23 2026
+    Info: Processing started: Mon Nov 23 11:43:28 2026
 Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off tp_nios_v -c tp_nios_v
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (115030): Assembler is generating device programming files
 Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 5294 megabytes
-    Info: Processing ended: Mon Nov 23 10:08:38 2026
-    Info: Elapsed time: 00:00:15
-    Info: Total CPU time (on all processors): 00:00:08
+    Info: Peak virtual memory: 5278 megabytes
+    Info: Processing ended: Mon Nov 23 11:43:47 2026
+    Info: Elapsed time: 00:00:19
+    Info: Total CPU time (on all processors): 00:00:13
 
 
