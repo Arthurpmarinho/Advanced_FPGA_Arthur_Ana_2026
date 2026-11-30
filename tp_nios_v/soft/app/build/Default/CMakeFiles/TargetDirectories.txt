@@ -1,9 +1,0 @@
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/CMakeFiles/app.elf.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/CMakeFiles/create-objdump.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/CMakeFiles/niosv-stack-report.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/CMakeFiles/create-hex.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/CMakeFiles/edit_cache.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/CMakeFiles/rebuild_cache.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/bsp/CMakeFiles/hal2_bsp.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/bsp/CMakeFiles/edit_cache.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/app/build/Default/bsp/CMakeFiles/rebuild_cache.dir
