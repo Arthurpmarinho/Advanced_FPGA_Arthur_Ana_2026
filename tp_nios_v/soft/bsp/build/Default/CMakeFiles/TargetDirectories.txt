@@ -1,3 +1,0 @@
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/bsp/build/Default/CMakeFiles/hal2_bsp.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/bsp/build/Default/CMakeFiles/edit_cache.dir
-C:/Users/ana_u/ENSEA/FPGA_adv/Advanced_FPGA_Arthur_Ana_2026/tp_nios_v/soft/bsp/build/Default/CMakeFiles/rebuild_cache.dir
