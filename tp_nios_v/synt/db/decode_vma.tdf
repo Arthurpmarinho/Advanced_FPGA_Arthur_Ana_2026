@@ -1,0 +1,188 @@
+--lpm_decode CBX_DECLARE_ALL_CONNECTED_PORTS="OFF" DEVICE_FAMILY="Cyclone V" LPM_DECODES=43 LPM_WIDTH=6 data enable eq
+--VERSION_BEGIN 24.1 cbx_cycloneii 2025:03:05:20:06:36:SC cbx_lpm_add_sub 2025:03:05:20:06:36:SC cbx_lpm_compare 2025:03:05:20:06:36:SC cbx_lpm_decode 2025:03:05:20:06:36:SC cbx_mgl 2025:03:05:20:07:01:SC cbx_nadder 2025:03:05:20:06:36:SC cbx_stratix 2025:03:05:20:06:36:SC cbx_stratixii 2025:03:05:20:06:36:SC  VERSION_END
+
+
+-- Copyright (C) 2025  Altera Corporation. All rights reserved.
+--  Your use of Altera Corporation's design tools, logic functions 
+--  and other software and tools, and any partner logic 
+--  functions, and any output files from any of the foregoing 
+--  (including device programming or simulation files), and any 
+--  associated documentation or information are expressly subject 
+--  to the terms and conditions of the Altera Program License 
+--  Subscription Agreement, the Altera Quartus Prime License Agreement,
+--  the Altera IP License Agreement, or other applicable license
+--  agreement, including, without limitation, that your use is for
+--  the sole purpose of programming logic devices manufactured by
+--  Altera and sold by Altera or its authorized distributors.  Please
+--  refer to the Altera Software License Subscription Agreements 
+--  on the Quartus Prime software download page.
+
+
+
+--synthesis_resources = lut 72 
+SUBDESIGN decode_vma
+( 
+	data[5..0]	:	input;
+	enable	:	input;
+	eq[42..0]	:	output;
+) 
+VARIABLE 
+	data_wire[5..0]	: WIRE;
+	enable_wire	: WIRE;
+	eq_node[42..0]	: WIRE;
+	eq_wire[63..0]	: WIRE;
+	w_anode1002w[3..0]	: WIRE;
+	w_anode1013w[3..0]	: WIRE;
+	w_anode1024w[3..0]	: WIRE;
+	w_anode1034w[3..0]	: WIRE;
+	w_anode1044w[3..0]	: WIRE;
+	w_anode1054w[3..0]	: WIRE;
+	w_anode1064w[3..0]	: WIRE;
+	w_anode1074w[3..0]	: WIRE;
+	w_anode1084w[3..0]	: WIRE;
+	w_anode1095w[3..0]	: WIRE;
+	w_anode1106w[3..0]	: WIRE;
+	w_anode1117w[3..0]	: WIRE;
+	w_anode1127w[3..0]	: WIRE;
+	w_anode1137w[3..0]	: WIRE;
+	w_anode1147w[3..0]	: WIRE;
+	w_anode1157w[3..0]	: WIRE;
+	w_anode1167w[3..0]	: WIRE;
+	w_anode1177w[3..0]	: WIRE;
+	w_anode1188w[3..0]	: WIRE;
+	w_anode1199w[3..0]	: WIRE;
+	w_anode1210w[3..0]	: WIRE;
+	w_anode1220w[3..0]	: WIRE;
+	w_anode1230w[3..0]	: WIRE;
+	w_anode1240w[3..0]	: WIRE;
+	w_anode1250w[3..0]	: WIRE;
+	w_anode1260w[3..0]	: WIRE;
+	w_anode1270w[3..0]	: WIRE;
+	w_anode1281w[3..0]	: WIRE;
+	w_anode1292w[3..0]	: WIRE;
+	w_anode1303w[3..0]	: WIRE;
+	w_anode1313w[3..0]	: WIRE;
+	w_anode1323w[3..0]	: WIRE;
+	w_anode1333w[3..0]	: WIRE;
+	w_anode1343w[3..0]	: WIRE;
+	w_anode1353w[3..0]	: WIRE;
+	w_anode1363w[3..0]	: WIRE;
+	w_anode617w[3..0]	: WIRE;
+	w_anode634w[3..0]	: WIRE;
+	w_anode651w[3..0]	: WIRE;
+	w_anode661w[3..0]	: WIRE;
+	w_anode671w[3..0]	: WIRE;
+	w_anode681w[3..0]	: WIRE;
+	w_anode691w[3..0]	: WIRE;
+	w_anode701w[3..0]	: WIRE;
+	w_anode711w[3..0]	: WIRE;
+	w_anode723w[3..0]	: WIRE;
+	w_anode734w[3..0]	: WIRE;
+	w_anode745w[3..0]	: WIRE;
+	w_anode755w[3..0]	: WIRE;
+	w_anode765w[3..0]	: WIRE;
+	w_anode775w[3..0]	: WIRE;
+	w_anode785w[3..0]	: WIRE;
+	w_anode795w[3..0]	: WIRE;
+	w_anode805w[3..0]	: WIRE;
+	w_anode816w[3..0]	: WIRE;
+	w_anode827w[3..0]	: WIRE;
+	w_anode838w[3..0]	: WIRE;
+	w_anode848w[3..0]	: WIRE;
+	w_anode858w[3..0]	: WIRE;
+	w_anode868w[3..0]	: WIRE;
+	w_anode878w[3..0]	: WIRE;
+	w_anode888w[3..0]	: WIRE;
+	w_anode898w[3..0]	: WIRE;
+	w_anode909w[3..0]	: WIRE;
+	w_anode920w[3..0]	: WIRE;
+	w_anode931w[3..0]	: WIRE;
+	w_anode941w[3..0]	: WIRE;
+	w_anode951w[3..0]	: WIRE;
+	w_anode961w[3..0]	: WIRE;
+	w_anode971w[3..0]	: WIRE;
+	w_anode981w[3..0]	: WIRE;
+	w_anode991w[3..0]	: WIRE;
+	w_data615w[2..0]	: WIRE;
+
+BEGIN 
+	data_wire[] = data[];
+	enable_wire = enable;
+	eq[] = eq_node[];
+	eq_node[42..0] = eq_wire[42..0];
+	eq_wire[] = ( ( w_anode1363w[3..3], w_anode1353w[3..3], w_anode1343w[3..3], w_anode1333w[3..3], w_anode1323w[3..3], w_anode1313w[3..3], w_anode1303w[3..3], w_anode1292w[3..3]), ( w_anode1270w[3..3], w_anode1260w[3..3], w_anode1250w[3..3], w_anode1240w[3..3], w_anode1230w[3..3], w_anode1220w[3..3], w_anode1210w[3..3], w_anode1199w[3..3]), ( w_anode1177w[3..3], w_anode1167w[3..3], w_anode1157w[3..3], w_anode1147w[3..3], w_anode1137w[3..3], w_anode1127w[3..3], w_anode1117w[3..3], w_anode1106w[3..3]), ( w_anode1084w[3..3], w_anode1074w[3..3], w_anode1064w[3..3], w_anode1054w[3..3], w_anode1044w[3..3], w_anode1034w[3..3], w_anode1024w[3..3], w_anode1013w[3..3]), ( w_anode991w[3..3], w_anode981w[3..3], w_anode971w[3..3], w_anode961w[3..3], w_anode951w[3..3], w_anode941w[3..3], w_anode931w[3..3], w_anode920w[3..3]), ( w_anode898w[3..3], w_anode888w[3..3], w_anode878w[3..3], w_anode868w[3..3], w_anode858w[3..3], w_anode848w[3..3], w_anode838w[3..3], w_anode827w[3..3]), ( w_anode805w[3..3], w_anode795w[3..3], w_anode785w[3..3], w_anode775w[3..3], w_anode765w[3..3], w_anode755w[3..3], w_anode745w[3..3], w_anode734w[3..3]), ( w_anode711w[3..3], w_anode701w[3..3], w_anode691w[3..3], w_anode681w[3..3], w_anode671w[3..3], w_anode661w[3..3], w_anode651w[3..3], w_anode634w[3..3]));
+	w_anode1002w[] = ( (w_anode1002w[2..2] & data_wire[5..5]), (w_anode1002w[1..1] & (! data_wire[4..4])), (w_anode1002w[0..0] & (! data_wire[3..3])), enable_wire);
+	w_anode1013w[] = ( (w_anode1013w[2..2] & (! w_data615w[2..2])), (w_anode1013w[1..1] & (! w_data615w[1..1])), (w_anode1013w[0..0] & (! w_data615w[0..0])), w_anode1002w[3..3]);
+	w_anode1024w[] = ( (w_anode1024w[2..2] & (! w_data615w[2..2])), (w_anode1024w[1..1] & (! w_data615w[1..1])), (w_anode1024w[0..0] & w_data615w[0..0]), w_anode1002w[3..3]);
+	w_anode1034w[] = ( (w_anode1034w[2..2] & (! w_data615w[2..2])), (w_anode1034w[1..1] & w_data615w[1..1]), (w_anode1034w[0..0] & (! w_data615w[0..0])), w_anode1002w[3..3]);
+	w_anode1044w[] = ( (w_anode1044w[2..2] & (! w_data615w[2..2])), (w_anode1044w[1..1] & w_data615w[1..1]), (w_anode1044w[0..0] & w_data615w[0..0]), w_anode1002w[3..3]);
+	w_anode1054w[] = ( (w_anode1054w[2..2] & w_data615w[2..2]), (w_anode1054w[1..1] & (! w_data615w[1..1])), (w_anode1054w[0..0] & (! w_data615w[0..0])), w_anode1002w[3..3]);
+	w_anode1064w[] = ( (w_anode1064w[2..2] & w_data615w[2..2]), (w_anode1064w[1..1] & (! w_data615w[1..1])), (w_anode1064w[0..0] & w_data615w[0..0]), w_anode1002w[3..3]);
+	w_anode1074w[] = ( (w_anode1074w[2..2] & w_data615w[2..2]), (w_anode1074w[1..1] & w_data615w[1..1]), (w_anode1074w[0..0] & (! w_data615w[0..0])), w_anode1002w[3..3]);
+	w_anode1084w[] = ( (w_anode1084w[2..2] & w_data615w[2..2]), (w_anode1084w[1..1] & w_data615w[1..1]), (w_anode1084w[0..0] & w_data615w[0..0]), w_anode1002w[3..3]);
+	w_anode1095w[] = ( (w_anode1095w[2..2] & data_wire[5..5]), (w_anode1095w[1..1] & (! data_wire[4..4])), (w_anode1095w[0..0] & data_wire[3..3]), enable_wire);
+	w_anode1106w[] = ( (w_anode1106w[2..2] & (! w_data615w[2..2])), (w_anode1106w[1..1] & (! w_data615w[1..1])), (w_anode1106w[0..0] & (! w_data615w[0..0])), w_anode1095w[3..3]);
+	w_anode1117w[] = ( (w_anode1117w[2..2] & (! w_data615w[2..2])), (w_anode1117w[1..1] & (! w_data615w[1..1])), (w_anode1117w[0..0] & w_data615w[0..0]), w_anode1095w[3..3]);
+	w_anode1127w[] = ( (w_anode1127w[2..2] & (! w_data615w[2..2])), (w_anode1127w[1..1] & w_data615w[1..1]), (w_anode1127w[0..0] & (! w_data615w[0..0])), w_anode1095w[3..3]);
+	w_anode1137w[] = ( (w_anode1137w[2..2] & (! w_data615w[2..2])), (w_anode1137w[1..1] & w_data615w[1..1]), (w_anode1137w[0..0] & w_data615w[0..0]), w_anode1095w[3..3]);
+	w_anode1147w[] = ( (w_anode1147w[2..2] & w_data615w[2..2]), (w_anode1147w[1..1] & (! w_data615w[1..1])), (w_anode1147w[0..0] & (! w_data615w[0..0])), w_anode1095w[3..3]);
+	w_anode1157w[] = ( (w_anode1157w[2..2] & w_data615w[2..2]), (w_anode1157w[1..1] & (! w_data615w[1..1])), (w_anode1157w[0..0] & w_data615w[0..0]), w_anode1095w[3..3]);
+	w_anode1167w[] = ( (w_anode1167w[2..2] & w_data615w[2..2]), (w_anode1167w[1..1] & w_data615w[1..1]), (w_anode1167w[0..0] & (! w_data615w[0..0])), w_anode1095w[3..3]);
+	w_anode1177w[] = ( (w_anode1177w[2..2] & w_data615w[2..2]), (w_anode1177w[1..1] & w_data615w[1..1]), (w_anode1177w[0..0] & w_data615w[0..0]), w_anode1095w[3..3]);
+	w_anode1188w[] = ( (w_anode1188w[2..2] & data_wire[5..5]), (w_anode1188w[1..1] & data_wire[4..4]), (w_anode1188w[0..0] & (! data_wire[3..3])), enable_wire);
+	w_anode1199w[] = ( (w_anode1199w[2..2] & (! w_data615w[2..2])), (w_anode1199w[1..1] & (! w_data615w[1..1])), (w_anode1199w[0..0] & (! w_data615w[0..0])), w_anode1188w[3..3]);
+	w_anode1210w[] = ( (w_anode1210w[2..2] & (! w_data615w[2..2])), (w_anode1210w[1..1] & (! w_data615w[1..1])), (w_anode1210w[0..0] & w_data615w[0..0]), w_anode1188w[3..3]);
+	w_anode1220w[] = ( (w_anode1220w[2..2] & (! w_data615w[2..2])), (w_anode1220w[1..1] & w_data615w[1..1]), (w_anode1220w[0..0] & (! w_data615w[0..0])), w_anode1188w[3..3]);
+	w_anode1230w[] = ( (w_anode1230w[2..2] & (! w_data615w[2..2])), (w_anode1230w[1..1] & w_data615w[1..1]), (w_anode1230w[0..0] & w_data615w[0..0]), w_anode1188w[3..3]);
+	w_anode1240w[] = ( (w_anode1240w[2..2] & w_data615w[2..2]), (w_anode1240w[1..1] & (! w_data615w[1..1])), (w_anode1240w[0..0] & (! w_data615w[0..0])), w_anode1188w[3..3]);
+	w_anode1250w[] = ( (w_anode1250w[2..2] & w_data615w[2..2]), (w_anode1250w[1..1] & (! w_data615w[1..1])), (w_anode1250w[0..0] & w_data615w[0..0]), w_anode1188w[3..3]);
+	w_anode1260w[] = ( (w_anode1260w[2..2] & w_data615w[2..2]), (w_anode1260w[1..1] & w_data615w[1..1]), (w_anode1260w[0..0] & (! w_data615w[0..0])), w_anode1188w[3..3]);
+	w_anode1270w[] = ( (w_anode1270w[2..2] & w_data615w[2..2]), (w_anode1270w[1..1] & w_data615w[1..1]), (w_anode1270w[0..0] & w_data615w[0..0]), w_anode1188w[3..3]);
+	w_anode1281w[] = ( (w_anode1281w[2..2] & data_wire[5..5]), (w_anode1281w[1..1] & data_wire[4..4]), (w_anode1281w[0..0] & data_wire[3..3]), enable_wire);
+	w_anode1292w[] = ( (w_anode1292w[2..2] & (! w_data615w[2..2])), (w_anode1292w[1..1] & (! w_data615w[1..1])), (w_anode1292w[0..0] & (! w_data615w[0..0])), w_anode1281w[3..3]);
+	w_anode1303w[] = ( (w_anode1303w[2..2] & (! w_data615w[2..2])), (w_anode1303w[1..1] & (! w_data615w[1..1])), (w_anode1303w[0..0] & w_data615w[0..0]), w_anode1281w[3..3]);
+	w_anode1313w[] = ( (w_anode1313w[2..2] & (! w_data615w[2..2])), (w_anode1313w[1..1] & w_data615w[1..1]), (w_anode1313w[0..0] & (! w_data615w[0..0])), w_anode1281w[3..3]);
+	w_anode1323w[] = ( (w_anode1323w[2..2] & (! w_data615w[2..2])), (w_anode1323w[1..1] & w_data615w[1..1]), (w_anode1323w[0..0] & w_data615w[0..0]), w_anode1281w[3..3]);
+	w_anode1333w[] = ( (w_anode1333w[2..2] & w_data615w[2..2]), (w_anode1333w[1..1] & (! w_data615w[1..1])), (w_anode1333w[0..0] & (! w_data615w[0..0])), w_anode1281w[3..3]);
+	w_anode1343w[] = ( (w_anode1343w[2..2] & w_data615w[2..2]), (w_anode1343w[1..1] & (! w_data615w[1..1])), (w_anode1343w[0..0] & w_data615w[0..0]), w_anode1281w[3..3]);
+	w_anode1353w[] = ( (w_anode1353w[2..2] & w_data615w[2..2]), (w_anode1353w[1..1] & w_data615w[1..1]), (w_anode1353w[0..0] & (! w_data615w[0..0])), w_anode1281w[3..3]);
+	w_anode1363w[] = ( (w_anode1363w[2..2] & w_data615w[2..2]), (w_anode1363w[1..1] & w_data615w[1..1]), (w_anode1363w[0..0] & w_data615w[0..0]), w_anode1281w[3..3]);
+	w_anode617w[] = ( (w_anode617w[2..2] & (! data_wire[5..5])), (w_anode617w[1..1] & (! data_wire[4..4])), (w_anode617w[0..0] & (! data_wire[3..3])), enable_wire);
+	w_anode634w[] = ( (w_anode634w[2..2] & (! w_data615w[2..2])), (w_anode634w[1..1] & (! w_data615w[1..1])), (w_anode634w[0..0] & (! w_data615w[0..0])), w_anode617w[3..3]);
+	w_anode651w[] = ( (w_anode651w[2..2] & (! w_data615w[2..2])), (w_anode651w[1..1] & (! w_data615w[1..1])), (w_anode651w[0..0] & w_data615w[0..0]), w_anode617w[3..3]);
+	w_anode661w[] = ( (w_anode661w[2..2] & (! w_data615w[2..2])), (w_anode661w[1..1] & w_data615w[1..1]), (w_anode661w[0..0] & (! w_data615w[0..0])), w_anode617w[3..3]);
+	w_anode671w[] = ( (w_anode671w[2..2] & (! w_data615w[2..2])), (w_anode671w[1..1] & w_data615w[1..1]), (w_anode671w[0..0] & w_data615w[0..0]), w_anode617w[3..3]);
+	w_anode681w[] = ( (w_anode681w[2..2] & w_data615w[2..2]), (w_anode681w[1..1] & (! w_data615w[1..1])), (w_anode681w[0..0] & (! w_data615w[0..0])), w_anode617w[3..3]);
+	w_anode691w[] = ( (w_anode691w[2..2] & w_data615w[2..2]), (w_anode691w[1..1] & (! w_data615w[1..1])), (w_anode691w[0..0] & w_data615w[0..0]), w_anode617w[3..3]);
+	w_anode701w[] = ( (w_anode701w[2..2] & w_data615w[2..2]), (w_anode701w[1..1] & w_data615w[1..1]), (w_anode701w[0..0] & (! w_data615w[0..0])), w_anode617w[3..3]);
+	w_anode711w[] = ( (w_anode711w[2..2] & w_data615w[2..2]), (w_anode711w[1..1] & w_data615w[1..1]), (w_anode711w[0..0] & w_data615w[0..0]), w_anode617w[3..3]);
+	w_anode723w[] = ( (w_anode723w[2..2] & (! data_wire[5..5])), (w_anode723w[1..1] & (! data_wire[4..4])), (w_anode723w[0..0] & data_wire[3..3]), enable_wire);
+	w_anode734w[] = ( (w_anode734w[2..2] & (! w_data615w[2..2])), (w_anode734w[1..1] & (! w_data615w[1..1])), (w_anode734w[0..0] & (! w_data615w[0..0])), w_anode723w[3..3]);
+	w_anode745w[] = ( (w_anode745w[2..2] & (! w_data615w[2..2])), (w_anode745w[1..1] & (! w_data615w[1..1])), (w_anode745w[0..0] & w_data615w[0..0]), w_anode723w[3..3]);
+	w_anode755w[] = ( (w_anode755w[2..2] & (! w_data615w[2..2])), (w_anode755w[1..1] & w_data615w[1..1]), (w_anode755w[0..0] & (! w_data615w[0..0])), w_anode723w[3..3]);
+	w_anode765w[] = ( (w_anode765w[2..2] & (! w_data615w[2..2])), (w_anode765w[1..1] & w_data615w[1..1]), (w_anode765w[0..0] & w_data615w[0..0]), w_anode723w[3..3]);
+	w_anode775w[] = ( (w_anode775w[2..2] & w_data615w[2..2]), (w_anode775w[1..1] & (! w_data615w[1..1])), (w_anode775w[0..0] & (! w_data615w[0..0])), w_anode723w[3..3]);
+	w_anode785w[] = ( (w_anode785w[2..2] & w_data615w[2..2]), (w_anode785w[1..1] & (! w_data615w[1..1])), (w_anode785w[0..0] & w_data615w[0..0]), w_anode723w[3..3]);
+	w_anode795w[] = ( (w_anode795w[2..2] & w_data615w[2..2]), (w_anode795w[1..1] & w_data615w[1..1]), (w_anode795w[0..0] & (! w_data615w[0..0])), w_anode723w[3..3]);
+	w_anode805w[] = ( (w_anode805w[2..2] & w_data615w[2..2]), (w_anode805w[1..1] & w_data615w[1..1]), (w_anode805w[0..0] & w_data615w[0..0]), w_anode723w[3..3]);
+	w_anode816w[] = ( (w_anode816w[2..2] & (! data_wire[5..5])), (w_anode816w[1..1] & data_wire[4..4]), (w_anode816w[0..0] & (! data_wire[3..3])), enable_wire);
+	w_anode827w[] = ( (w_anode827w[2..2] & (! w_data615w[2..2])), (w_anode827w[1..1] & (! w_data615w[1..1])), (w_anode827w[0..0] & (! w_data615w[0..0])), w_anode816w[3..3]);
+	w_anode838w[] = ( (w_anode838w[2..2] & (! w_data615w[2..2])), (w_anode838w[1..1] & (! w_data615w[1..1])), (w_anode838w[0..0] & w_data615w[0..0]), w_anode816w[3..3]);
+	w_anode848w[] = ( (w_anode848w[2..2] & (! w_data615w[2..2])), (w_anode848w[1..1] & w_data615w[1..1]), (w_anode848w[0..0] & (! w_data615w[0..0])), w_anode816w[3..3]);
+	w_anode858w[] = ( (w_anode858w[2..2] & (! w_data615w[2..2])), (w_anode858w[1..1] & w_data615w[1..1]), (w_anode858w[0..0] & w_data615w[0..0]), w_anode816w[3..3]);
+	w_anode868w[] = ( (w_anode868w[2..2] & w_data615w[2..2]), (w_anode868w[1..1] & (! w_data615w[1..1])), (w_anode868w[0..0] & (! w_data615w[0..0])), w_anode816w[3..3]);
+	w_anode878w[] = ( (w_anode878w[2..2] & w_data615w[2..2]), (w_anode878w[1..1] & (! w_data615w[1..1])), (w_anode878w[0..0] & w_data615w[0..0]), w_anode816w[3..3]);
+	w_anode888w[] = ( (w_anode888w[2..2] & w_data615w[2..2]), (w_anode888w[1..1] & w_data615w[1..1]), (w_anode888w[0..0] & (! w_data615w[0..0])), w_anode816w[3..3]);
+	w_anode898w[] = ( (w_anode898w[2..2] & w_data615w[2..2]), (w_anode898w[1..1] & w_data615w[1..1]), (w_anode898w[0..0] & w_data615w[0..0]), w_anode816w[3..3]);
+	w_anode909w[] = ( (w_anode909w[2..2] & (! data_wire[5..5])), (w_anode909w[1..1] & data_wire[4..4]), (w_anode909w[0..0] & data_wire[3..3]), enable_wire);
+	w_anode920w[] = ( (w_anode920w[2..2] & (! w_data615w[2..2])), (w_anode920w[1..1] & (! w_data615w[1..1])), (w_anode920w[0..0] & (! w_data615w[0..0])), w_anode909w[3..3]);
+	w_anode931w[] = ( (w_anode931w[2..2] & (! w_data615w[2..2])), (w_anode931w[1..1] & (! w_data615w[1..1])), (w_anode931w[0..0] & w_data615w[0..0]), w_anode909w[3..3]);
+	w_anode941w[] = ( (w_anode941w[2..2] & (! w_data615w[2..2])), (w_anode941w[1..1] & w_data615w[1..1]), (w_anode941w[0..0] & (! w_data615w[0..0])), w_anode909w[3..3]);
+	w_anode951w[] = ( (w_anode951w[2..2] & (! w_data615w[2..2])), (w_anode951w[1..1] & w_data615w[1..1]), (w_anode951w[0..0] & w_data615w[0..0]), w_anode909w[3..3]);
+	w_anode961w[] = ( (w_anode961w[2..2] & w_data615w[2..2]), (w_anode961w[1..1] & (! w_data615w[1..1])), (w_anode961w[0..0] & (! w_data615w[0..0])), w_anode909w[3..3]);
+	w_anode971w[] = ( (w_anode971w[2..2] & w_data615w[2..2]), (w_anode971w[1..1] & (! w_data615w[1..1])), (w_anode971w[0..0] & w_data615w[0..0]), w_anode909w[3..3]);
+	w_anode981w[] = ( (w_anode981w[2..2] & w_data615w[2..2]), (w_anode981w[1..1] & w_data615w[1..1]), (w_anode981w[0..0] & (! w_data615w[0..0])), w_anode909w[3..3]);
+	w_anode991w[] = ( (w_anode991w[2..2] & w_data615w[2..2]), (w_anode991w[1..1] & w_data615w[1..1]), (w_anode991w[0..0] & w_data615w[0..0]), w_anode909w[3..3]);
+	w_data615w[2..0] = data_wire[2..0];
+END;
+--VALID FILE

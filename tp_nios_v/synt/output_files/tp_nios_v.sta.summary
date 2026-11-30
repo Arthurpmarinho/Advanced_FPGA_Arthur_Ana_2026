@@ -2,84 +2,228 @@
 Timing Analyzer Summary
 ------------------------------------------------------------
 
+Type  : Slow 1100mV 100C Model Setup 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 3.540
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Setup 'i_clk'
+Slack : 6.491
+TNS   : 0.000
+
 Type  : Slow 1100mV 100C Model Setup 'altera_reserved_tck'
-Slack : 10.561
+Slack : 9.753
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Hold 'i_clk'
+Slack : 0.193
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Hold 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.420
 TNS   : 0.000
 
 Type  : Slow 1100mV 100C Model Hold 'altera_reserved_tck'
-Slack : 0.443
+Slack : 0.528
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Recovery 'i_clk'
+Slack : 13.073
 TNS   : 0.000
 
 Type  : Slow 1100mV 100C Model Recovery 'altera_reserved_tck'
-Slack : 14.531
+Slack : 13.996
 TNS   : 0.000
 
 Type  : Slow 1100mV 100C Model Removal 'altera_reserved_tck'
-Slack : 0.920
+Slack : 0.977
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Removal 'i_clk'
+Slack : 1.001
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.925
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Minimum Pulse Width 'i_clk'
+Slack : 8.757
 TNS   : 0.000
 
 Type  : Slow 1100mV 100C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 15.464
+Slack : 15.351
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 17.103
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Setup 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.331
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Setup 'i_clk'
+Slack : 6.469
 TNS   : 0.000
 
 Type  : Slow 1100mV -40C Model Setup 'altera_reserved_tck'
-Slack : 10.964
+Slack : 9.949
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Hold 'i_clk'
+Slack : 0.209
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Hold 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.395
 TNS   : 0.000
 
 Type  : Slow 1100mV -40C Model Hold 'altera_reserved_tck'
-Slack : 0.436
+Slack : 0.547
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Recovery 'i_clk'
+Slack : 13.442
 TNS   : 0.000
 
 Type  : Slow 1100mV -40C Model Recovery 'altera_reserved_tck'
-Slack : 14.688
+Slack : 14.140
 TNS   : 0.000
 
 Type  : Slow 1100mV -40C Model Removal 'altera_reserved_tck'
-Slack : 0.832
+Slack : 0.920
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Removal 'i_clk'
+Slack : 0.930
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.925
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Minimum Pulse Width 'i_clk'
+Slack : 8.754
 TNS   : 0.000
 
 Type  : Slow 1100mV -40C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 15.475
+Slack : 15.321
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 17.074
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Setup 'i_clk'
+Slack : 12.694
 TNS   : 0.000
 
 Type  : Fast 1100mV 100C Model Setup 'altera_reserved_tck'
-Slack : 13.436
+Slack : 13.384
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Setup 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 20.830
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Hold 'i_clk'
+Slack : 0.165
 TNS   : 0.000
 
 Type  : Fast 1100mV 100C Model Hold 'altera_reserved_tck'
-Slack : 0.149
+Slack : 0.166
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Hold 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.184
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Recovery 'i_clk'
+Slack : 15.477
 TNS   : 0.000
 
 Type  : Fast 1100mV 100C Model Recovery 'altera_reserved_tck'
-Slack : 15.951
+Slack : 15.683
 TNS   : 0.000
 
 Type  : Fast 1100mV 100C Model Removal 'altera_reserved_tck'
-Slack : 0.370
+Slack : 0.449
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Removal 'i_clk'
+Slack : 0.494
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.925
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Minimum Pulse Width 'i_clk'
+Slack : 8.490
 TNS   : 0.000
 
 Type  : Fast 1100mV 100C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 15.401
+Slack : 15.313
+TNS   : 0.000
+
+Type  : Fast 1100mV 100C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 17.407
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Setup 'i_clk'
+Slack : 13.966
 TNS   : 0.000
 
 Type  : Fast 1100mV -40C Model Setup 'altera_reserved_tck'
-Slack : 14.146
+Slack : 14.003
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Setup 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 22.340
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Hold 'i_clk'
+Slack : 0.125
 TNS   : 0.000
 
 Type  : Fast 1100mV -40C Model Hold 'altera_reserved_tck'
-Slack : 0.128
+Slack : 0.143
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Hold 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.171
 TNS   : 0.000
 
 Type  : Fast 1100mV -40C Model Recovery 'altera_reserved_tck'
-Slack : 16.190
+Slack : 15.962
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Recovery 'i_clk'
+Slack : 16.319
 TNS   : 0.000
 
 Type  : Fast 1100mV -40C Model Removal 'altera_reserved_tck'
-Slack : 0.292
+Slack : 0.365
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Removal 'i_clk'
+Slack : 0.423
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.925
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Minimum Pulse Width 'i_clk'
+Slack : 8.421
 TNS   : 0.000
 
 Type  : Fast 1100mV -40C Model Minimum Pulse Width 'altera_reserved_tck'
-Slack : 15.409
+Slack : 15.292
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Minimum Pulse Width 'telecran0|pll0|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 17.413
 TNS   : 0.000
 
 ------------------------------------------------------------
