@@ -17,9 +17,9 @@ set_location_assignment PIN_AF22 -to o_led[6]
 set_location_assignment PIN_AG20 -to o_led[7]
 set_location_assignment PIN_AG18 -to o_led[8]
 set_location_assignment PIN_AG15 -to o_led[9]
-set_location_assignment PIN_Y11  -to io_i2c_scl
+set_location_assignment PIN_Y11 -to io_i2c_scl
 set_location_assignment PIN_AB26 -to io_i2c_sda
-set_location_assignment PIN_W14  -to o_i2c_ncs
+set_location_assignment PIN_W14 -to o_i2c_ncs
 set_location_assignment PIN_AB25 -to o_i2c_sdo
 
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to io_i2c_scl
